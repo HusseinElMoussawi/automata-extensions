@@ -12,7 +12,7 @@
   <img src="docs/img/execution.gif" alt="Exécution animée du DFA minimal de (a|b)*abb sur le mot babb" width="560">
 </p>
 
-| | |
+| Ressource | Contenu |
 |---|---|
 | 📘 **Documentation complète (PDF)** | [`docs/documentation.pdf`](docs/documentation.pdf) : toutes les fonctions et classes (plus de 180 entrées), chacune avec un exemple exécutable et sa sortie |
 | 📓 **Notebooks de démonstration** | [`notebooks/`](notebooks/) : 4 notebooks construits à partir d'exercices de TD |
