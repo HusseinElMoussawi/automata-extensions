@@ -1,0 +1,8 @@
+# Dépendances d'exécution
+automata-lib==9.2.0
+graphviz>=0.20          # objet graphviz.Source (méthode graph()) ; le logiciel Graphviz
+                        # (programme « dot ») doit aussi être installé pour SVG/PDF/PNG
+
+# Développement et démonstration
+pytest>=7
+jupyterlab>=4           # notebooks de démonstration

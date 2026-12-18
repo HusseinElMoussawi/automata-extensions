@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.venv/
+venv/
+# fichiers LaTeX intermédiaires
+docs/build/
+*.aux
+*.log
+*.toc
+*.out
+# la vidéo est publiée dans une Release GitHub (fichier > 100 Mo)
+*.mp4
+*.mov
+*.mkv
