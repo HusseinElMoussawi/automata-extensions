@@ -16,7 +16,7 @@
 |---|---|
 | 📘 **Documentation complète (PDF)** | [`docs/documentation.pdf`](docs/documentation.pdf) : toutes les fonctions et classes (plus de 180 entrées), chacune avec un exemple exécutable et sa sortie |
 | 📓 **Notebooks de démonstration** | [`notebooks/`](notebooks/) : 4 notebooks construits à partir d'exercices de TD |
-| 🎬 **Vidéo de présentation** | YouTube : *lien à ajouter* · copie : [Releases du dépôt](../../releases) |
+| 🎬 **Vidéo de présentation** | YouTube : (https://www.youtube.com/watch?v=8xBdH0BJc9E) · copie : [Releases du dépôt](../../releases) |
 
 ---
 
